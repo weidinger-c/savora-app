@@ -5,6 +5,7 @@ Public pages for **Savora**, a recipe manager for iPhone, iPad and Mac by Christ
 - `index.html` — landing page
 - `privacy.html` — privacy policy (App Store *Privacy Policy URL*)
 - `support.html` — support page (App Store *Support URL*)
+- `icon.png` — app icon, used as the Apple touch icon and link-preview image
 
 Published with GitHub Pages from the `main` branch, root folder:
 

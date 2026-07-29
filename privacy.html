@@ -9,7 +9,10 @@
 <meta property="og:title" content="Privacy Policy &mdash; Savora">
 <meta property="og:description" content="Savora does not collect, store, transmit, or share any personal data.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d98324'/%3E%3C/svg%3E">
+<meta property="og:image" content="https://weidinger-c.github.io/savora-app/icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAkFBMVEVeVB+pkmbnzaeTXyaUdE1fKw5pZkrMn2cCAgCTkR3MrIi2pof979GSHwg0OB88Qij9+vR0YyF3hBTTpgz//wCni2H/AADIayvUdUvitppdWhmrjSOlmFzYtYns0J8Af393IhJ/f3+fBQCqVQDCYijdqjjGgmn/5zni1H//4a/02rj53cLw2LT65cXOtpFQVTmurGksAAAAMHRSTlP+/f39/vv//QD8/v//+f//DZb+/QGOAf/7HRWbG6GMAosCgAN/LYP//zN/g/7+/v+tOyIKAAACQUlEQVR42k2TB5KkMAxFFZww0NCT8+Ysm/vfbr88U7OropoGPX9FqMDu/4jkbM1NlmawO12/72W/KXT1qfxuxhPRKzBsqTqtmr+WD4Xu90drPF0QiXtgTtRV1/VWzzcPVM7TlOEmBSAz81zb0iSskVTXz4V2nmDwV5tTmnufA37ZOKjGGB/o5Sf8F1y7JEpt6HfaUrN8q1D5SJ7eyJDpEPdLWzola3dKKyTI02MiCBzptQ5rS0jS7lb3R/L0OlOf6ThkNEKk9SRiIcagDnAXE+MjHeznDZgl3CyrciAWfzdSSCnICCGN8coCJVVqi2jujNQPaBzczZFu1gJa1wGgKYG5N1TpxJHYQGAcVBdBdtASBmIyFHBR6mNeOluvSB/6SAXRxc+70cHwN9baM+J4T1EK8rT+jiSXgDDKNAhkhBA/hAech23+jB3BUdwqgC4uC0TSBgUM3yznzExoHGKwpKHhCDuwVYTAe6bKHUGkb93eDD0jOrEFJg2BYtQqQebTbO+WAMxwA3QgsjCA8B+w0dF9xhikA9QdwMT/KaAKd6hOAE4BRfDpRDIaaFK3UzIhTFovLwndQB+ZNyiOSm2G3/vv/h8TAKKDamURxrxDwNA8X5+TTpdKz+ypsu8Mro61xp/F2PurpI90zwjwlp+PNTtn1nGMAXzDh9PRzO4/2Zc0jmXCVo0qz4We9ucuGDv6qlHdnAXNw/+Frkq5hj+OrPU2Z+QDvbEm1/t+RQXE03VEJ1AuEIqBMUR8aS+/SrkpfwF8qUuBcW+lpwAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="icon.png">
 <style>
 :root {
   color-scheme: light dark;
@@ -67,10 +70,12 @@ header.site .wrap {
   font-weight: 650; font-size: 1.05rem; letter-spacing: -.01em;
   color: var(--text); text-decoration: none;
 }
-.brand .mark {
-  width: 26px; height: 26px; border-radius: 8px; flex: none;
-  background: linear-gradient(140deg, var(--saffron-soft), var(--saffron));
-  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .06);
+.brand .mark { width: 28px; height: 28px; flex: none; display: block; }
+
+.hero-icon {
+  width: 88px; height: 88px; display: block;
+  margin: 0 0 1.4rem; border-radius: 20px;
+  box-shadow: var(--shadow);
 }
 nav.site { display: flex; gap: 1.1rem; font-size: .95rem; }
 nav.site a { color: var(--text-muted); text-decoration: none; }
@@ -136,7 +141,7 @@ footer.site a:hover { color: var(--accent); }
 <body>
 <header class="site">
   <div class="wrap">
-    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>Savora</a>
+    <a class="brand" href="index.html"><img class="mark" src="data:image/png;base64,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" alt="" width="28" height="28">Savora</a>
     <nav class="site">
       <a href="index.html">Home</a>
       <a href="privacy.html" aria-current="page">Privacy</a>
