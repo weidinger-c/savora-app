@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Savora &mdash; Your Personal Recipe Book</title>
+<meta name="description" content="Savora is a recipe manager for iPhone, iPad and Mac. Privacy policy and support.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Savora &mdash; Your Personal Recipe Book">
+<meta property="og:description" content="Savora is a recipe manager for iPhone, iPad and Mac. Privacy policy and support.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d98324'/%3E%3C/svg%3E">
+<style>
+:root {
+  color-scheme: light dark;
+  --saffron: #d98324;
+  --saffron-soft: #f0a848;
+  --olive: #6b7a4a;
+  --bg: #fdfaf5;
+  --bg-elev: #ffffff;
+  --text: #2b2723;
+  --text-muted: #6d6259;
+  --border: #e8e0d4;
+  --accent: var(--saffron);
+  --shadow: 0 1px 2px rgba(43, 39, 35, .05), 0 8px 24px rgba(43, 39, 35, .06);
+  --radius: 14px;
+  --maxw: 46rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --saffron: #e8a33d;
+    --saffron-soft: #f0b968;
+    --olive: #9aab72;
+    --bg: #17150f;
+    --bg-elev: #201d16;
+    --text: #efe8dc;
+    --text-muted: #a9a094;
+    --border: #322d24;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .28);
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 1.25rem; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { color: var(--saffron-soft); }
+
+header.site {
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-elev);
+}
+header.site .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem; flex-wrap: wrap; padding-top: .9rem; padding-bottom: .9rem;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: .6rem;
+  font-weight: 650; font-size: 1.05rem; letter-spacing: -.01em;
+  color: var(--text); text-decoration: none;
+}
+.brand .mark {
+  width: 26px; height: 26px; border-radius: 8px; flex: none;
+  background: linear-gradient(140deg, var(--saffron-soft), var(--saffron));
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .06);
+}
+nav.site { display: flex; gap: 1.1rem; font-size: .95rem; }
+nav.site a { color: var(--text-muted); text-decoration: none; }
+nav.site a:hover, nav.site a[aria-current="page"] { color: var(--accent); }
+nav.site a[aria-current="page"] { font-weight: 600; }
+
+main { padding: 3rem 0 4rem; }
+h1 {
+  font-size: clamp(1.9rem, 5vw, 2.5rem); line-height: 1.2;
+  letter-spacing: -.022em; margin: 0 0 .4rem;
+}
+h2 {
+  font-size: 1.2rem; letter-spacing: -.01em;
+  margin: 2.4rem 0 .6rem; padding-top: .2rem;
+}
+h2:first-of-type { margin-top: 2rem; }
+p { margin: 0 0 1rem; }
+.lede { font-size: 1.1rem; color: var(--text-muted); margin-bottom: 1.6rem; }
+.updated {
+  display: inline-block; font-size: .85rem; color: var(--text-muted);
+  border: 1px solid var(--border); border-radius: 999px;
+  padding: .18rem .7rem; margin-bottom: 1.8rem;
+}
+ul { padding-left: 1.15rem; margin: 0 0 1rem; }
+li { margin-bottom: .5rem; }
+li::marker { color: var(--accent); }
+strong { font-weight: 620; }
+
+.card {
+  background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.3rem 1.4rem;
+  box-shadow: var(--shadow); margin: 1.6rem 0;
+}
+.card h2, .card h3 { margin-top: 0; }
+.card p:last-child { margin-bottom: 0; }
+
+.tiles { display: grid; gap: 1rem; grid-template-columns: 1fr 1fr; margin: 2rem 0 0; }
+@media (max-width: 34rem) { .tiles { grid-template-columns: 1fr; } }
+.tile {
+  display: block; text-decoration: none; color: inherit;
+  background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.2rem 1.3rem;
+  box-shadow: var(--shadow); transition: border-color .15s ease, transform .15s ease;
+}
+.tile:hover { border-color: var(--accent); transform: translateY(-1px); color: inherit; }
+.tile .t { font-weight: 640; margin-bottom: .25rem; }
+.tile .d { color: var(--text-muted); font-size: .95rem; }
+
+.qa { border-top: 1px solid var(--border); padding-top: 1.1rem; margin-top: 1.1rem; }
+.qa:first-of-type { border-top: 0; padding-top: 0; margin-top: 0; }
+.qa .q { font-weight: 620; margin-bottom: .3rem; }
+.qa p:last-child { margin-bottom: 0; }
+
+footer.site {
+  border-top: 1px solid var(--border); padding: 1.6rem 0 2.4rem;
+  color: var(--text-muted); font-size: .9rem;
+}
+footer.site .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+footer.site a { color: var(--text-muted); }
+footer.site a:hover { color: var(--accent); }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>Savora</a>
+    <nav class="site">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <h1>Savora</h1>
+    <p class="lede">Your personal recipe book for iPhone, iPad and Mac. Every recipe you love &mdash;
+    from favourite websites, family cookbooks, or your own kitchen experiments &mdash; beautifully
+    organised and always at hand.</p>
+
+    <div class="tiles">
+      <a class="tile" href="privacy.html">
+        <div class="t">Privacy Policy</div>
+        <div class="d">What Savora does and does not do with your data. Short version: nothing leaves your device.</div>
+      </a>
+      <a class="tile" href="support.html">
+        <div class="t">Support</div>
+        <div class="d">Questions, bug reports and feature requests &mdash; and answers to the common ones.</div>
+      </a>
+    </div>
+
+    <div class="card">
+      <p>Savora is made by Christoph Weidinger. For anything at all, write to
+      <a href="mailto:christoph.weidinger.work@gmail.com">christoph.weidinger.work@gmail.com</a>.</p>
+    </div>
+
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>&copy; 2026 Christoph Weidinger</span>
+    <span><a href="privacy.html">Privacy</a> &middot; <a href="support.html">Support</a> &middot; <a href="mailto:christoph.weidinger.work@gmail.com">Contact</a></span>
+  </div>
+</footer>
+</body>
+</html>
